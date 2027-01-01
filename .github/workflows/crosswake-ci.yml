@@ -306,7 +306,7 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6.0.2
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22.x"
       - name: Install brandbook tool dependencies
@@ -362,7 +362,7 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6.0.2
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22.x"
       - name: Install brand e2e dependencies
@@ -489,7 +489,7 @@ jobs:
       - uses: ./.github/actions/setup-elixir-cache
         with:
           mix-env: test
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22.14.0"
       - name: Verify repository formatting
@@ -538,7 +538,7 @@ jobs:
           version-file: .tool-versions
           version-type: strict
           install-hex: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22.14.0"
       - name: Install Hex
@@ -582,7 +582,7 @@ jobs:
         with:
           mix-env: dev
           working-directory: examples/phoenix_host
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22.14.0"
       - name: Compile the example Phoenix host (dev env)
@@ -627,7 +627,7 @@ jobs:
       - uses: ./.github/actions/setup-elixir-cache
         with:
           mix-env: test
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22.14.0"
       - name: Run root and companion proof
@@ -727,7 +727,7 @@ jobs:
       - uses: ./.github/actions/setup-elixir-cache
         with:
           mix-env: test
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22.14.0"
       - name: Compile with repository warning policy
@@ -856,7 +856,7 @@ jobs:
       - uses: ./.github/actions/setup-android-jvm
         with:
           working-directory: packages/crosswake-shell-core-android
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22.14.0"
       - name: Run Android JVM tests
@@ -959,7 +959,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22.14.0"
       - id: swift-cache-identity
@@ -998,7 +998,7 @@ jobs:
         with:
           elixir-version: "1.19.5"
           otp-version: "27.3"
-      - uses: actions/setup-java@de7274f081f381c8f8158605e0321c36c376e2e6 # v6
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6
         with:
           distribution: temurin
           java-version: "17"
@@ -1135,7 +1135,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22.14.0"
       - name: Install example-host Node dependencies
@@ -1196,7 +1196,7 @@ jobs:
         with:
           mix-env: test
           working-directory: examples/phoenix_host
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22.14.0"
       - name: Compile example host with warnings as errors
@@ -1270,7 +1270,7 @@ jobs:
         with:
           mix-env: test
           working-directory: examples/phoenix_host
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22.14.0"
       - name: Compile example host with warnings as errors
@@ -1418,7 +1418,7 @@ jobs:
         with:
           elixir-version: "1.19.5"
           otp-version: "27.3"
-      - uses: actions/setup-java@de7274f081f381c8f8158605e0321c36c376e2e6 # v6
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6
         with:
           distribution: temurin
           java-version: "17"
