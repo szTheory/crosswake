@@ -51,7 +51,7 @@ jobs:
         with:
           version-file: .tool-versions
           version-type: strict
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '20'
       - name: Install Mix + Node deps
@@ -77,7 +77,7 @@ jobs:
           CI: ""
         run: bin/capture-collateral.sh --web-only
       - name: Render see-it-run.gif (terminal cast)
-        uses: charmbracelet/vhs-action@f6d7db07a432fcd3b06772628d36a57f96d95dcf # v2
+        uses: charmbracelet/vhs-action@0aaf74bab0f8f2acdeb31659800925cce8923073 # v2
         with:
           path: brandbook/collateral/see-it-run/see-it-run.tape
           install-fonts: true
@@ -129,7 +129,7 @@ jobs:
       - name: Self-check — size budget (<1MB total)
         run: bash script/check-collateral-size.sh
       - name: Open auto-PR with refreshed collateral
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8
+        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8
         with:
           branch: collateral/auto-refresh
           base: main
